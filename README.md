@@ -20,3 +20,11 @@ This demo requires Python 3.9 or higher.
 1. On the command line, run `poetry run python main.py`
 
 You should receive the message "The <flagKey> feature flag evaluates to <flagValue>.". The application will run continuously and react to the flag changes in LaunchDarkly.
+
+## Using UV
+```
+uv pip install -r pyproject.toml
+uv run main.py
+```
+
+

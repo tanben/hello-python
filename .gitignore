@@ -1,2 +1,14 @@
 .python-version
 poetry.lock
+.env
+.venv
+.pytest_cache
+.ruff_cache
+.mypy_cache
+.DS_Store
+.idea
+.vscode
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
